@@ -1,0 +1,29 @@
+body{
+  background-color: beige;
+}
+h1{
+  color: brown;
+  border:inset 3px;
+  box-sizing: inherit;
+  padding: 0lvi;
+  margin: 5px;
+}
+p{
+ 
+  background-color: aquamarine;
+  box-sizing: inherit;
+
+
+}
+img{
+
+  display:inline-flex
+}
+
+main article a{
+  color: chartreuse;
+  background-color: blueviolet;
+}
+div nav p{
+  color: rgb(255, 60, 0);
+}
